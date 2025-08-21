@@ -5,6 +5,8 @@ use App\http\Controllers\ContactController;
 use App\http\Controllers\AproposController;
 use App\http\Controllers\UserController;
 use App\http\Controllers\EtudiantController;
+use App\http\Controllers\AuthController;
+
 
 
 
@@ -20,10 +22,11 @@ use App\http\Controllers\EtudiantController;
 |
 */
 
-Route::get('/', [HomeController::class,'index']);
+Route::get('/dashboard', [HomeController::class,'index']);
 Route::get('/show', [HomeController::class,'show']);
 Route::get('/listUsers', [UserController::class,'index']);
-
+Route::get('/login', [AuthController::class,'login'])->name('login');
+Route::get('/', [AuthController::class,'handlelogin'])->name('handlelogin');
 
 Route::get('/apropos', [AproposController::class,'apropos']);
 Route::get('/listEtudiant', [EtudiantController::class,'listEtudiant']);

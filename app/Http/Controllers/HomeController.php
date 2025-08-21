@@ -8,7 +8,7 @@ class HomeController extends Controller
 {
     public function index(){
         $name="SINY DIAW";
-        return view("accueil",compact('name'));
+        return view("layout/dashboard",compact('name'));
     }
     public function show(){
         $name="SINY DIOP";
