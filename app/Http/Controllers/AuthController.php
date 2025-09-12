@@ -20,7 +20,7 @@ class AuthController extends Controller
             return redirect("/dashboard");
             # code...
         }else{
-           return redirect('/login')->with("error_msg","parametre non reconnu");
+           return redirect('/')->with("error_msg","parametre non reconnu");
         }
     }
     //

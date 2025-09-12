@@ -26,7 +26,8 @@
 		    <div class="d-flex flex-column align-content-end">
 			    <div class="app-auth-body mx-auto">	
 				    <div class="app-auth-branding mb-4"><a class="app-logo" href="index.html"><img class="logo-icon me-2" src="{{asset('assets/images/app-logo.svg')}}" alt="logo"></a></div>
-					<h2 class="auth-heading text-center mb-5">AUTHENTIFICATION</h2>
+					<h2 class="auth-heading text-center mb-5">AUTHENTIFICATION </h2>
+					{{Hash::make('aze') }}
 			        <div class="auth-form-container text-start">
 						<form class="auth-form login-form" methode="post" action="{{route('handlelogin')}}">    
                             @csrf
@@ -34,14 +35,15 @@
                             @if(Session::get('error_msg'))
                            <b style="font-size:10px;color:red" class="text-center">{{Session::get('error_msg')}}</b>
                             @endif
-                            {{Hash::make('azy') }}
+                            
+
 							<div class="email mb-3">
 								<label class="sr-only" for="signin-email">Email</label>
-								<input id="signin-email" name="email" type="email" class="form-control signin-email" placeholder="Email address" required="required">
+								<input id="signin-email" name="email" type="email" class="form-control signin-email" placeholder="Addresse gmail" required="required">
 							</div><!--//form-group-->
 							<div class="password mb-3">
-								<label class="sr-only" for="signin-password">Password</label>
-								<input id="signin-password" name="password" type="password" class="form-control signin-password" placeholder="Password" required="required">
+								<label class="sr-only" for="signin-password">Mot de passe</label>
+								<input id="signin-password" name="password" type="password" class="form-control signin-password" placeholder="Mot de passe" required="required">
 								<div class="extra mt-3 row justify-content-between">
 									<div class="col-6">
 										<div class="form-check">
@@ -63,7 +65,7 @@
 							</div>
 						</form>
 						
-						<div class="auth-option text-center pt-5">Pas de compte? Inscrire <a class="text-link" href="signup.html" >here</a>.</div>
+						<div class="auth-option text-center pt-5">Pas de compte? Inscrire <a class="text-link" href="signup.html" >Ici</a>.</div>
 					</div><!--//auth-form-container-->	
 
 			    </div><!--//auth-body-->
@@ -71,7 +73,7 @@
 			    <footer class="app-auth-footer">
 				    <div class="container text-center py-3">
 				         <!--/* This template is free as long as you keep the footer attribution link. If you'd like to use the template without the attribution link, you can buy the commercial license via our website: themes.3rdwavemedia.com Thank you for your support. :) */-->
-			        <small class="copyright">Designed with <span class="sr-only">love</span><i class="fas fa-heart" style="color: #fb866a;"></i> by <a class="app-link" href="http://themes.3rdwavemedia.com" target="_blank">Xiaoying Riley</a> for developers</small>
+			        <small class="copyright">Developper par <span class="sr-only">love</span><i class="fas fa-heart" style="color: #fb866a;"></i> par <a class="app-link" href="http://themes.3rdwavemedia.com" target="_blank">DiawTech</a> DSI</small>
 				       
 				    </div>
 			    </footer><!--//app-auth-footer-->	
@@ -85,16 +87,15 @@
 			    <div class="d-flex flex-column align-content-end h-100">
 				    <div class="h-100"></div>
 				    <div class="overlay-content p-3 p-lg-4 rounded">
-					    <h5 class="mb-3 overlay-title">Explore Portal Admin Template</h5>
-					    <div>Portal is a free Bootstrap 5 admin dashboard template. You can download and view the template license <a href="https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/">here</a>.</div>
+					    <h5 class="mb-3 overlay-title">Bienvenue sur le Dashboard de Salary Manager.</h5>
+					    <div> Vous avez un aperçu 
+							<a href="https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/">here</a>.</div>
 				    </div>
 				</div>
 		    </div><!--//auth-background-overlay-->
 	    </div><!--//auth-background-col-->
     
     </div><!--//row-->
-
-
 </body>
 </html> 
 

@@ -13,10 +13,10 @@
     <link rel="shortcut icon" href="favicon.ico"> 
     
     <!-- FontAwesome JS-->
-    <script defer src="assets/plugins/fontawesome/js/all.min.js"></script>
+    <script defer src="{{ asset('assets/plugins/fontawesome/js/all.min.js')}}"></script>
     
     <!-- App CSS -->  
-    <link id="theme-style" rel="stylesheet" href="assets/css/portal.css">
+    <link id="theme-style" rel="stylesheet" href="{{ asset('assets/css/portal.css')}}">
 
 </head> 
 
@@ -25,7 +25,9 @@
         @include('layout.topbar')
         @include('layout.sidebar')
     </header><!--//app-header-->
-    
+     <main class="app-content p-4">
+        @yield('content')
+    </main>
     					
 
  
